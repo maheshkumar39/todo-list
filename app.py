@@ -3,6 +3,8 @@ import mysql.connector
 from mysql.connector import Error
 import re
 
+import utils.transport
+import utils.session
 app = Flask(__name__, static_url_path='/static', static_folder='static', template_folder='templates')
 
 def get_db_connection():
